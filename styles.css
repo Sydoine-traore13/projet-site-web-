@@ -1,0 +1,173 @@
+
+/* Variables */
+:root {
+  --color-primary: #17ed17; /* Rouge pour accent (Ouagadougou sur la carte) */
+  --color-bg: #e4e9e4ec;
+  --color-text: #0d0c0ff6;
+  --color-muted: #0a0101;
+  --color-footer-bg: #379717;
+  --color-footer-text: #84cd3b;
+  --color-border: #0c6d19;
+  --font-sans: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Reset */
+
+*{ box-sizing: border-box;
+  margin:0;
+   padding:0 1 1;}
+
+body {
+  font-family: 3var(--font-sans);
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Navbar */
+.navbar {
+  background: #065f34;
+  border-bottom: 1px solid var(--color-border);
+}
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+}
+.logo {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: var(--color-primary);
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.nav-links a {
+  text-decoration: none;
+  color:#e9f1e9;
+  font-weight: 500;
+}
+.nav-links a:hover {
+  color: var(--color-primary);
+}
+
+/* Intro */
+.intro {
+  padding: 24px 0;
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--color-muted);
+}
+
+/* Gallery */
+.gallery {
+  padding: 300px 15px;
+}
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+.gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Map */
+.map {
+  padding: 32px 15px;
+  text-align: center;
+}
+.map h2 {
+  margin-bottom: 40px;
+  font-size: 1.5rem;
+  color: var(--color-primary);
+}
+.map img {
+  max-width: 200%;
+  border: 2px solid var(--color-border);
+  border-radius: 50px;
+}
+
+/* Comment button */
+.comment {
+  text-align: center;
+  padding: 32px 0;
+}
+.btn-primary {
+  background: var(--color-primary);
+  color: #d3f649;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.btn-primary:hover {
+  background: #07d01b;
+}
+
+/* Footer */
+.footer {
+  background:#04753d ;
+  color:#161c19 ;
+  padding: 5px 0;
+}
+.footer-grid {
+  width: 300%;
+     display: grid;
+     grid-template-columns: 1fr 1fr; 
+     gap: 10px;
+    background-color: #065f34; 
+     padding: 10px
+}
+
+.footer-section h4
+ {
+  margin-bottom: 15px;
+  color:#06140d;
+}
+
+.footer-section a {
+  color: #0d0f0e ;
+  text-decoration: none;
+}
+.footer-section a:hover
+ {
+  color: #0ce47b ;
+}
+.social-links
+ {
+  display: flex;
+  gap: 12px;
+}
+
+
+.small 
+{
+  text-align: center;
+  margin-top: 25px;
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .grid-2 { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+}
+
+
+
+       
